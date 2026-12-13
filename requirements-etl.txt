@@ -1,0 +1,4 @@
+pandas==3.1.2
+numpy==2.4.6
+pytest==9.2.0
+opencv-python-headless==5.1.0.95

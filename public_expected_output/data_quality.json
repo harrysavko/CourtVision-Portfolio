@@ -1,0 +1,18 @@
+{
+  "match_id": "synthetic_match_001",
+  "fps": 30.0,
+  "total_frames": 214,
+  "duration_seconds": 7.133333333333334,
+  "original_ball_detections": 202,
+  "ball_outliers_removed": 1,
+  "interpolated_frames": 3,
+  "usable_ball_frames": 204,
+  "missing_ball_frames": 10,
+  "original_detection_rate_pct": 94.39,
+  "usable_detection_rate_pct": 95.33,
+  "player_records": 428,
+  "player_detection_rate_pct": 100.0,
+  "candidate_shots": 5,
+  "assigned_shots": 5,
+  "available_speed_estimates": 4
+}

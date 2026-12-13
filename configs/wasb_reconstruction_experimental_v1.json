@@ -1,0 +1,145 @@
+{
+  "algorithm_id": "wasb_reconstruction_experimental_v1",
+  "version": 1,
+  "phase": "13.8",
+  "status": "frozen_pending_diagnostic_evaluation",
+  "created_utc": "2026-12-04T17:05:08.450577+00:00",
+  "production_enabled": false,
+  "offline_bidirectional": true,
+  "coordinate_space": "original_video_pixels",
+  "image_width": 1728,
+  "image_height": 1080,
+  "detectors": [
+    {
+      "id": "maximum_050",
+      "method": "maximum",
+      "threshold": 0.5,
+      "role": "primary"
+    },
+    {
+      "id": "maximum_030",
+      "method": "maximum",
+      "threshold": 0.3,
+      "role": "higher_recall_challenger"
+    },
+    {
+      "id": "original_030",
+      "method": "original",
+      "threshold": 0.3,
+      "role": "reference_control"
+    }
+  ],
+  "diagnostic_intervals": {
+    "independent_001": [
+      15,
+      314
+    ],
+    "independent_002": [
+      180,
+      287
+    ]
+  },
+  "preprocessing": {
+    "algorithm": "remove_ball_outliers_v2",
+    "max_burst": 8,
+    "max_bridge": 6,
+    "min_deviation": 35.0,
+    "agreement_px": 24.0,
+    "uncertainty_multiplier": 4.0,
+    "preserve_inherited_first_pass": true,
+    "first_pass_defaults": {
+      "max_burst": 5,
+      "min_deviation": 40.0,
+      "agreement_px": 20.0,
+      "noise_multiplier": 6.0
+    },
+    "preserve_original_coordinates": true,
+    "allow_coordinate_replacement": false
+  },
+  "reconstruction": {
+    "algorithm": "guarded_hybrid_v2",
+    "max_gap": 3,
+    "motion_gate": true,
+    "minimum_contiguous_anchors_per_side": 4,
+    "minimum_anchor_peak_probability": 0.5,
+    "maximum_anchor_fit_residual_px": 3.0,
+    "maximum_directional_disagreement_px": 10.0,
+    "maximum_noise_px_exclusive": 1.75,
+    "maximum_velocity_change_px_per_frame": 10.0,
+    "maximum_hybrid_disagreement_px": 3.0,
+    "maximum_distance_from_each_directional_fit_px": 5.0,
+    "require_finite_noise": true,
+    "require_finite_motion_change": true,
+    "require_complete_gap_acceptance": true,
+    "require_in_image_coordinates": true,
+    "allow_extrapolation": false,
+    "allow_boundary_reconstruction": false,
+    "allow_hidden_event_reconstruction": false,
+    "allow_rejected_observation_reconstruction": false,
+    "allow_gap_containing_rejected_observation": false,
+    "allow_recursive_anchors": false,
+    "allow_cross_rally_anchors": false,
+    "allow_detector_switching": false
+  },
+  "output_policy": {
+    "preserve_all_frames": true,
+    "preserve_raw_detector_fields": true,
+    "separate_raw_filtered_reconstructed_coordinates": true,
+    "position_states": [
+      "observed",
+      "reconstructed",
+      "rejected",
+      "missing"
+    ],
+    "record_rejection_reasons": true,
+    "record_reconstruction_reasons": true,
+    "record_gap_lengths": true,
+    "record_anchor_frames": true,
+    "record_runtime": true,
+    "exclusive_output_creation": true,
+    "fingerprint_before_evaluation": true
+  },
+  "evaluation_policy": {
+    "tolerance_px": 10.0,
+    "minimum_confirmed_precision_pct": 95.0,
+    "minimum_recall_pct": 75.0,
+    "maximum_rmse_px": 10.0,
+    "minimum_reconstructed_confirmed_precision_pct": 95.0,
+    "require_no_new_confirmed_false_positions": true,
+    "require_no_lost_correct_raw_positions": true,
+    "require_no_increase_in_max_error_px": true,
+    "require_no_decrease_in_recall": true,
+    "require_no_decrease_in_confirmed_precision": true,
+    "require_measurable_improvement": true,
+    "measurable_improvement": "more_correct_positions_or_fewer_confirmed_false_positions",
+    "apply_acceptance_checks_per_rally_and_pooled": true,
+    "report_p95_error": true,
+    "report_observed_and_reconstructed_separately": true,
+    "preserve_raw_control_results": true,
+    "fallback_if_no_improvement": "unmodified_raw_detector",
+    "candidate_oracle_recall_is_detector_only": true,
+    "both_existing_rallies_are_diagnostic": true,
+    "independent_validation_required": true,
+    "ground_truth_allowed_during_inference": false
+  },
+  "provenance": {
+    "input_sha256": {
+      "output/independent_validation/wasb_context_combination_round_001/combination_manifest.json": "2d8c6f1f66f8ebd385a5f8912aabca9c64160ac7bd25e752b0077199b3bc18f3",
+      "output/independent_validation/wasb_context_combination_round_001/combined_predictions.csv": "7cff605a1bdb6f113e62b30a0b4193d7b8aafe930dda4c3ec7a3b4070e509b96",
+      "configs/wasb_overlapping_experimental_v1.json": "6a496dc8bf3a1254f7b804ba84389ba0fdeb209e224ed0a3d1ff44147acbf486",
+      "configs/tracking_v1_frozen.json": "e170666084d1d6823427b2a4918edd8a032e707cca08e73a1fe7c248371e3fa2",
+      "docs/phase_13_7_detector_decision.md": "ee0e746d60b04e3ea74a25bb28904c9eb3d7592aa2f983367a99f77658e9ea36"
+    },
+    "source_sha256": {
+      "src/outliers.py": "99329bbe777e210a1b84d877873ebe21d05f55391f364eb72d6df1256297586f",
+      "src/outliers_v2.py": "ebeb7fd7cc17f52574f8b46b46bf63ae6a1a0db70aa009321aa46098aedbeaa0",
+      "src/hybrid_v2.py": "97b3a3bb13a4b5f74e45eb70c95caa4687b8521ca47fe5a9fb6338a54ab603ad",
+      "src/reconstruction.py": "818d255148fcdca5fe44c072a1565567f14a65b612ca83bec58af48ad622b530",
+      "src/physics.py": "d1f2acee8fc34dd9ed66a69f735945e2c8213e9999b0899ec9b777ac8fb1940b",
+      "src/spline.py": "3601bcdccaf46074e31b16031d17574ffa82ac37bc728c9d9853574d7188d0f4",
+      "src/kalman_smoother.py": "2ed899b419cfd08d6dc75c1b5115a919b3715b1bb1fb5a19eaa5edce0617b573"
+    },
+    "git_staged_diff_sha256": "c6f0c481d8cc58473ff18195642ebaeef8cfd172edfdeccc67c82dc6bc11ef2a",
+    "git_unstaged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

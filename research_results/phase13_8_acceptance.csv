@@ -1,0 +1,16 @@
+detector_id,scope,lost_correct,new_correct,new_false,removed_false,safety_gates_pass,measurable_improvement,detector_oracle_target_met
+maximum_050,development_001,0,0,0,2,True,True,True
+maximum_050,independent_001,0,0,0,0,True,False,False
+maximum_050,independent_002,0,0,0,0,True,False,True
+maximum_050,newer_rallies_pooled,0,0,0,0,True,False,False
+maximum_050,all_three_pooled,0,0,0,2,True,True,True
+maximum_030,development_001,0,0,0,2,True,True,True
+maximum_030,independent_001,0,0,0,0,True,False,False
+maximum_030,independent_002,0,0,0,1,True,True,True
+maximum_030,newer_rallies_pooled,0,0,0,1,True,True,True
+maximum_030,all_three_pooled,0,0,0,3,True,True,True
+original_030,development_001,0,0,0,2,True,True,True
+original_030,independent_001,0,0,0,0,True,False,False
+original_030,independent_002,0,0,0,0,True,False,True
+original_030,newer_rallies_pooled,0,0,0,0,True,False,False
+original_030,all_three_pooled,0,0,0,2,True,True,True

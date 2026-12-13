@@ -1,0 +1,48 @@
+{
+  "repository": "https://github.com/nttcom/WASB-SBDT",
+  "commit": "923462cacdeb3353b84ddebdedb3f4b7a8553b0f",
+  "source_license": "MIT",
+  "files": [
+    {
+      "upstream_path": "LICENSE.md",
+      "local_path": "vendor_wasb/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/nttcom/WASB-SBDT/923462cacdeb3353b84ddebdedb3f4b7a8553b0f/LICENSE.md",
+      "bytes": 1087,
+      "git_blob_sha1": "ae2f6a170e59dc3c3ed53fa6cb35ad0b73e86c79",
+      "sha256": "baacee1457206bea9c07ee9e515c2e56b0d6d06773f070718bd019c2e11db652"
+    },
+    {
+      "upstream_path": "src/models/hrnet.py",
+      "local_path": "vendor_wasb/hrnet.py",
+      "url": "https://raw.githubusercontent.com/nttcom/WASB-SBDT/923462cacdeb3353b84ddebdedb3f4b7a8553b0f/src/models/hrnet.py",
+      "bytes": 20173,
+      "git_blob_sha1": "a178251f42efae921f14a47e92cb73a13a5a8a7e",
+      "sha256": "862ce90279a44ad19dd0590e073a8089c1cf4bd79eca0930189dda9106fa83f5"
+    },
+    {
+      "upstream_path": "src/configs/model/wasb.yaml",
+      "local_path": "vendor_wasb/wasb.yaml",
+      "url": "https://raw.githubusercontent.com/nttcom/WASB-SBDT/923462cacdeb3353b84ddebdedb3f4b7a8553b0f/src/configs/model/wasb.yaml",
+      "bytes": 968,
+      "git_blob_sha1": "a1c2dedc32c8f5465e808df55fdf3d6d3534c046",
+      "sha256": "cab434199852e2c6b50aeb9881c0032931d3d2b16492afade6eb8b8866ab07f0"
+    },
+    {
+      "upstream_path": "src/utils/image.py",
+      "local_path": "vendor_wasb/image.py",
+      "url": "https://raw.githubusercontent.com/nttcom/WASB-SBDT/923462cacdeb3353b84ddebdedb3f4b7a8553b0f/src/utils/image.py",
+      "bytes": 8405,
+      "git_blob_sha1": "06de18efef694bd00608c3a02905d91bb1452a84",
+      "sha256": "989e380db81405ac435d88515ccf4070b9c1d8f9b600334caaf2d04a5c02c9f2"
+    },
+    {
+      "upstream_path": "MODEL_ZOO.md",
+      "local_path": "vendor_wasb/MODEL_ZOO.md",
+      "url": "https://raw.githubusercontent.com/nttcom/WASB-SBDT/923462cacdeb3353b84ddebdedb3f4b7a8553b0f/MODEL_ZOO.md",
+      "bytes": 4465,
+      "git_blob_sha1": "8b6847677f8f39aeac8044f1b6b7b47accb85413",
+      "sha256": "1589a8a13c531b2508796a85a1fe59fdebbe8305b509cb73900815d51ebe4d14"
+    }
+  ],
+  "weights_downloaded": false
+}

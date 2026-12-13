@@ -1,0 +1,49 @@
+# Local staging only; separate from the submitted ETL Dockerfile.
+FROM python:3.11-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_DISABLE_PIP_VERSION_CHECK=1 HOME=/home/courtvision
+WORKDIR /app
+RUN useradd --create-home --uid 10001 --shell /usr/sbin/nologin courtvision
+COPY requirements-deployment.txt /tmp/requirements-deployment.txt
+RUN python -m pip install --no-cache-dir -r /tmp/requirements-deployment.txt && python -m pip check
+COPY --chown=10001:10001 [".streamlit/config.toml", "/app/.streamlit/config.toml"]
+COPY --chown=10001:10001 ["LICENSE", "/app/LICENSE"]
+COPY --chown=10001:10001 ["dashboard/app.py", "/app/dashboard/app.py"]
+COPY --chown=10001:10001 ["dashboard/architecture_page.py", "/app/dashboard/architecture_page.py"]
+COPY --chown=10001:10001 ["dashboard/assets/system_architecture.svg", "/app/dashboard/assets/system_architecture.svg"]
+COPY --chown=10001:10001 ["dashboard/chart_style.py", "/app/dashboard/chart_style.py"]
+COPY --chown=10001:10001 ["dashboard/data_layer.py", "/app/dashboard/data_layer.py"]
+COPY --chown=10001:10001 ["dashboard/match_registry.py", "/app/dashboard/match_registry.py"]
+COPY --chown=10001:10001 ["dashboard/replay_urls.py", "/app/dashboard/replay_urls.py"]
+COPY --chown=10001:10001 ["dashboard/requirements.txt", "/app/dashboard/requirements.txt"]
+COPY --chown=10001:10001 ["dashboard/research_ball.py", "/app/dashboard/research_ball.py"]
+COPY --chown=10001:10001 ["dashboard/research_ball_ui.py", "/app/dashboard/research_ball_ui.py"]
+COPY --chown=10001:10001 ["dashboard/research_data.py", "/app/dashboard/research_data.py"]
+COPY --chown=10001:10001 ["dashboard/research_movement.py", "/app/dashboard/research_movement.py"]
+COPY --chown=10001:10001 ["dashboard/research_movement_ui.py", "/app/dashboard/research_movement_ui.py"]
+COPY --chown=10001:10001 ["dashboard/research_page.py", "/app/dashboard/research_page.py"]
+COPY --chown=10001:10001 ["dashboard/research_player_detail.py", "/app/dashboard/research_player_detail.py"]
+COPY --chown=10001:10001 ["dashboard/research_player_detail_ui.py", "/app/dashboard/research_player_detail_ui.py"]
+COPY --chown=10001:10001 ["dashboard/selection_ui.py", "/app/dashboard/selection_ui.py"]
+COPY --chown=10001:10001 ["deployment/replay_service.py", "/app/deployment/replay_service.py"]
+COPY --chown=10001:10001 ["public_expected_output/ball_tracking.csv", "/app/public_expected_output/ball_tracking.csv"]
+COPY --chown=10001:10001 ["public_expected_output/data_quality.json", "/app/public_expected_output/data_quality.json"]
+COPY --chown=10001:10001 ["public_expected_output/player_summary.csv", "/app/public_expected_output/player_summary.csv"]
+COPY --chown=10001:10001 ["public_expected_output/player_tracking.csv", "/app/public_expected_output/player_tracking.csv"]
+COPY --chown=10001:10001 ["public_expected_output/shot_statistics.csv", "/app/public_expected_output/shot_statistics.csv"]
+COPY --chown=10001:10001 ["public_sample/court_calibration.json", "/app/public_sample/court_calibration.json"]
+COPY --chown=10001:10001 ["public_sample/ground_truth.json", "/app/public_sample/ground_truth.json"]
+COPY --chown=10001:10001 ["public_sample/sample_tracking.json", "/app/public_sample/sample_tracking.json"]
+COPY --chown=10001:10001 ["public_sample/shot_events.json", "/app/public_sample/shot_events.json"]
+COPY --chown=10001:10001 ["src/__init__.py", "/app/src/__init__.py"]
+COPY --chown=10001:10001 ["src/transform.py", "/app/src/transform.py"]
+# Approved public aggregate research only.
+COPY --chown=10001:10001 ["research_results/development_methods.csv", "/app/research_results/development_methods.csv"]
+COPY --chown=10001:10001 ["research_results/phase13_8_acceptance.csv", "/app/research_results/phase13_8_acceptance.csv"]
+COPY --chown=10001:10001 ["research_results/phase13_8_decisions.csv", "/app/research_results/phase13_8_decisions.csv"]
+COPY --chown=10001:10001 ["research_results/phase13_8_metrics.csv", "/app/research_results/phase13_8_metrics.csv"]
+COPY --chown=10001:10001 ["research_results/pool_methods.csv", "/app/research_results/pool_methods.csv"]
+COPY --chown=10001:10001 ["research_results/reconstruction.csv", "/app/research_results/reconstruction.csv"]
+COPY --chown=10001:10001 ["research_results/research_manifest.json", "/app/research_results/research_manifest.json"]
+COPY --chown=10001:10001 ["dashboard/public_replay.py", "/app/dashboard/public_replay.py"]
+COPY --chown=10001:10001 ["assets/courtvision-architecture.svg", "/app/assets/courtvision-architecture.svg"]
+USER 10001:10001

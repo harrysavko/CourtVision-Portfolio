@@ -1,0 +1,9 @@
+# CourtVision dashboard dependencies (separate from requirements-etl.txt).
+# Streamlit Community Cloud installs this file because it sits next to the
+# entrypoint, dashboard/app.py.
+# 1.68 is the first version this app was verified on; it relies on bind=,
+# required= and alt= in Streamlit's widget and chart commands.
+streamlit>=1.68,<2
+pandas>=2.2
+plotly>=6.0
+numpy>=1.26

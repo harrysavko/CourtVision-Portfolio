@@ -1,0 +1,3 @@
+match_id,player_id,total_frames,detected_frames,distance_m,average_speed_kmh,max_speed_kmh,detection_rate_pct,assigned_shots
+synthetic_match_001,1,214,214,17.933,9.093,14.382,100.0,3
+synthetic_match_001,2,214,214,18.051,9.153,14.326,100.0,2

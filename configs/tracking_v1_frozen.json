@@ -1,0 +1,136 @@
+{
+  "algorithm_id": "courtvision_tracking_v1",
+  "phase": "12.7.1",
+  "status": "frozen_configuration_pending_validation",
+  "recorded_utc": "2026-12-04T02:50:43.154686+00:00",
+  "production_enabled": false,
+  "offline_bidirectional": true,
+  "inference": {
+    "model": "reference_ai/models/yolo5_last.pt",
+    "class_id": 0,
+    "class_name": "tennis ball",
+    "device": "cpu",
+    "primary": {
+      "imgsz": 640,
+      "confidence": 0.025,
+      "selection": "highest_confidence"
+    },
+    "fallback": {
+      "imgsz": 768,
+      "confidence": 0.15,
+      "selection": "highest_confidence",
+      "missing_frames_only": true
+    },
+    "temporal_recovery": {
+      "candidate_sources": [
+        {
+          "imgsz": 640,
+          "confidence": 0.01
+        },
+        {
+          "imgsz": 960,
+          "confidence": 0.15
+        }
+      ],
+      "use_all_saved_candidates": true,
+      "anchor_source": "primary_fallback_union",
+      "freeze_anchors": true,
+      "require_left_anchor": true,
+      "require_right_anchor": true,
+      "max_anchor_distance_frames": 4,
+      "expected_location": "linear_interpolation",
+      "max_motion_residual_px": 18.0,
+      "min_residual_separation_px": 5.0,
+      "allow_extrapolation": false,
+      "replace_existing_observations": false,
+      "promote_recovered_candidates_to_anchors": false,
+      "resolution_priority": [
+        640,
+        960
+      ]
+    },
+    "crop_detection_enabled": false,
+    "coordinate_space": "original_video_pixels"
+  },
+  "preprocessing": {
+    "algorithm": "gap_aware_v2"
+  },
+  "reconstruction": {
+    "algorithm": "hybrid_v2",
+    "max_gap": 10,
+    "motion_gate": true
+  },
+  "validation_policy": {
+    "ground_truth_allowed_during_inference": false,
+    "save_predictions_before_annotation": true,
+    "tune_on_independent_validation": false,
+    "accuracy_over_coverage": true,
+    "preserve_production_baseline": true,
+    "preserve_all_experiments": true,
+    "development_target_precision_5px": 0.90625
+  },
+  "development_benchmark": {
+    "independent_validation": false,
+    "frames": 214,
+    "visible_frames": 213,
+    "uncertain_frames": 1,
+    "primary_detections": 137,
+    "fallback_additions": 30,
+    "temporal_640_additions": 5,
+    "temporal_960_additions": 8,
+    "fused_detections": 180,
+    "rejected_observations": 0,
+    "reconstructed_positions": 3,
+    "final_positions": 183,
+    "coverage_pct": 85.514,
+    "rmse_px": 3.549,
+    "max_error_px": 8.793,
+    "precision_5px_pct": 89.071,
+    "recall_5px_pct": 76.526,
+    "precision_10px_pct": 100.0,
+    "recall_10px_pct": 85.915,
+    "incorrect_positions_10px": 0,
+    "original_observations_preserved": 96
+  },
+  "provenance": {
+    "git_head": "3304205df3df1265ebf1f5e252589da007499bbf",
+    "python": "3.11.16",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "ultralytics": "8.4.226",
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "opencv-python": "5.1.0.95",
+      "opencv-python-headless": null,
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "pytest": "9.2.0"
+    },
+    "previously_reported_passing_tests": 102,
+    "pre_refactor_source_sha256": {
+      "src/extract.py": "5583eaf8159791b5fb8049dfe3e385ea135733976edcf7d1855a9393a587f411",
+      "src/transform.py": "63dbe70fbaa2ae7f09dc857c6ba303362ec1ebc3b24c5991df73e9815bd975e6",
+      "src/outliers_v2.py": "ebeb7fd7cc17f52574f8b46b46bf63ae6a1a0db70aa009321aa46098aedbeaa0",
+      "src/hybrid_v2.py": "97b3a3bb13a4b5f74e45eb70c95caa4687b8521ca47fe5a9fb6338a54ab603ad",
+      "src/hybrid_v3.py": "d952e438217be0770d149f6ce71bc37a3c8661ce2e70acd19361ae17b60d9c06",
+      "src/pipeline.py": "6096b35181d1adc8656e66e280f573dc0b693f8630994762aa11bf92c6e4ae0f",
+      "src/evaluation.py": "7e183e5c212d71c2c63f28100de90c263551e45fb933084fa7d36fa221d48119",
+      "scripts/annotate_ball.py": "34cd0a455f84e05ebbf5ff5efaadda57a6d6fcd0cd4ef9a295ce6bfdd39232db",
+      "scripts/benchmark_real.py": "6df730e922d6ba99e1d0e8f439dca2982c41846eab6ce846c26066675d117ff3",
+      "scripts/experiment_ball_detection.py": "f0cf664187e838dfc8bd72b8271edd7694be5deaecd373f1f2f96e10ae590342",
+      "scripts/evaluate_ball_detection.py": "dd7b277f8e8c735da3f6aeb5cdf98835224c855f34ff05b0df6d285227a0c1bd",
+      "scripts/experiment_detection_fusion.py": "c7f0dec683098044d6656e4cf1694a47069d8f2b2b6d245e90c421a263dbcdec",
+      "scripts/experiment_fused_reconstruction.py": "f48c473f8fc8664c2a2b6d506dd850bf03a81e425cc94cec10c866e2b792a5b5",
+      "scripts/experiment_crop_detection.py": "392fc16a081c9058ba7db669601c3a61ec10cae2cc80dd5e3d2c2decfba2e58e",
+      "reference_ai/trackers/ball_tracker.py": "b1289c0f4b8f486c51233c2ea6af0ea7d7b0f2c790f848576fdfbccea6990b14"
+    },
+    "development_artifact_sha256": {
+      "reference_ai/models/yolo5_last.pt": "78ee855b3cf621c28c481f3cf2ed9ef3fad96437cf6f58aeac70ed25b8be94db",
+      "reference_ai/input_videos/input_video.mp4": "5f2584a2010864d5d8624c325d7f0571d48bd0756164657ef603dc8a97bab22d",
+      "data/sample_tracking.json": "c812d43a0cbc5bd60f8138e46713cff7d83a31a3877ef043885a2bf36cbb5290",
+      "output/original/ball_tracking.csv": "df6078893ff91dbff930c2dcc2ed5f7e24282499b698c0a195cdc2cf5486e880",
+      "output/detection_experiments/fusion_round_001/fusion_temporal_both.csv": "8ba2f7c9e4e76094d2d0f6d805f7f08406402b6e6d031cfe11da567aaf6d2be7",
+      "output/detection_experiments/reconstruction_round_001/fusion_temporal_both_final.csv": "06dfa63c9b8e0387c6125aa378a77ac6fd3b38c3649be0567f4b784b27a5cac4"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+detector_id,all_scope_safety_pass,pooled_improvement,preprocessing_eligible_strict,preprocessing_eligible_pooled_improvement_only,all_scope_detector_oracle_target_met
+maximum_050,True,True,False,True,False
+maximum_030,True,True,False,True,False
+original_030,True,True,False,True,False

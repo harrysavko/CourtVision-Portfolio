@@ -1,0 +1,1612 @@
+{
+  "imported_utc": "2026-12-07T21:11:13+00:00",
+  "importer": "dashboard/import_research.py",
+  "source_root": "Historical research workspace (not distributed)",
+  "sources": [
+    {
+      "id": "evaluation_v1",
+      "path": "output/independent_validation/evaluation_v1/comparison.csv",
+      "sha256": "8b084f675a51cb283ecabf74ed474fc3538bcb9be50277c77e44904ce3335563",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "evaluation_v1_reconstruction",
+      "path": "output/independent_validation/evaluation_v1/reconstruction_only.csv",
+      "sha256": "26f1b3ac4047f375ce5aa5e37d15158f8b80057aa8aa2d4070198baf9ea08f13",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "evaluation_v1_manifest",
+      "path": "output/independent_validation/evaluation_v1/evaluation_manifest.json",
+      "sha256": "40a37bd28dfa2f7c3a06860f2e8bea2012a75a6ea3d852b9f406ccf18bdd2a5d",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "etl_flags_001",
+      "path": "output/independent_validation/evaluation_v1/independent_001_original_etl.csv",
+      "sha256": "78cdf67b23d116bcbc3641a37d0478b25420b7e9f55378710276955ee5cff360",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "etl_flags_002",
+      "path": "output/independent_validation/evaluation_v1/independent_002_original_etl.csv",
+      "sha256": "f62eaa13779c1d0ddeca07a7af16c0b8f575d40a674208289ff323b510c1d0e2",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "wasb_full",
+      "path": "output/independent_validation/wasb_full_evaluation_round_001/wasb_comparison.csv",
+      "sha256": "918f14e636850fe5a0f1c816b45d284ff302235ba9cb4d49aac08933cc4b2003",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "wasb_full_manifest",
+      "path": "output/independent_validation/wasb_full_evaluation_round_001/evaluation_manifest.json",
+      "sha256": "d1a6bada0d0997cb5bcd4bdd9a2cbe741042b7f8ef7a058259782bca89930675",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "tracknetv2_full",
+      "path": "output/independent_validation/tracknetv2_full_evaluation_round_001/tracknetv2_comparison.csv",
+      "sha256": "e9341cdc4cc4e323d2e811b9cfdcbbd44593a02fde8950911405ce3e2b704682",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "tracknetv2_full_manifest",
+      "path": "output/independent_validation/tracknetv2_full_evaluation_round_001/evaluation_manifest.json",
+      "sha256": "14141c1da249bf44c3c633c016ad4df3ed526113db440bc1b8dfb5fe08ca0016",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "tracknetv2_capture_manifest",
+      "path": "output/independent_validation/tracknetv2_independent_001_round_001/capture_manifest.json",
+      "sha256": "8a03038d56af633fd0f4f17947d184024e210da16cc8de61e43c6a1dc1721ec5",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "wasb_context",
+      "path": "output/independent_validation/wasb_context_evaluation_round_001/detector_comparison.csv",
+      "sha256": "b2fa9166b8601cc40ae3499e91e3ebe956c97dc3b135f26de4dfb0325a1f1c83",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "wasb_context_manifest",
+      "path": "output/independent_validation/wasb_context_evaluation_round_001/evaluation_manifest.json",
+      "sha256": "7614403489ef92ff86f9fbe0e2dfa093f76e337f1b96547ee768c4cbbbee1776",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "cached_recovery",
+      "path": "output/independent_validation/wasb_cached_recovery_evaluation_round_001/detector_comparison.csv",
+      "sha256": "5d076c40870cef8845623863e9fd0f26240393e0da0f9db5effdbb2660a21eaf",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "cached_recovery_manifest",
+      "path": "output/independent_validation/wasb_cached_recovery_evaluation_round_001/evaluation_manifest.json",
+      "sha256": "d732dffc6b45ee2eea3a16513fe41caf557813224cd94a4b6cd6669b60a3087d",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "cached_recovery_rejections",
+      "path": "output/independent_validation/wasb_cached_recovery_evaluation_round_001/rejection_summary.csv",
+      "sha256": "225cedfffc68e2541419da7411fda46e9c4d8c4594bc90aa5b413d2be6ad7bb5",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "phase13_8_metrics",
+      "path": "output/independent_validation/wasb_reconstruction_evaluation_round_001/metrics.csv",
+      "sha256": "340164186a1cdc98d3341df3a341ef44bcfbda0541568d496886b51a4c954f4a",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "phase13_8_acceptance",
+      "path": "output/independent_validation/wasb_reconstruction_evaluation_round_001/acceptance_checks.csv",
+      "sha256": "1e7118774866cc545dbb79d013d1da46bc94c4481a02eb155df1b1127a82f518",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "phase13_8_decisions",
+      "path": "output/independent_validation/wasb_reconstruction_evaluation_round_001/detector_decisions.csv",
+      "sha256": "8ceb0ba6dc60ee7faee9288c36d633a01606ef98be377296ee4b148a2dc237d3",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "phase13_8_manifest",
+      "path": "output/independent_validation/wasb_reconstruction_evaluation_round_001/evaluation_manifest.json",
+      "sha256": "7548158caff3451ee2b8fee4cc6a4b233adb50075ec2b729715f45c257c6e600",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "complementarity",
+      "path": "output/independent_validation/detector_complementarity_round_001/state_contingency.csv",
+      "sha256": "0f91963b0dc08b826b0ee8fd6201336710d8bbe254d961920bb7468fdb21dc32",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "complementarity_manifest",
+      "path": "output/independent_validation/detector_complementarity_round_001/analysis_manifest.json",
+      "sha256": "fce3532ee79581b6b8d719418aca5dc0d0fd6cae03a669512eefc81474951a06",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "failure_summary",
+      "path": "output/independent_validation/detector_failure_comparison_round_002/wasb_failure_summary.csv",
+      "sha256": "65203899ecd2f94b47efff08604fbab4b19a6360110b9ab012ae45defbda4f9d",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "failure_manifest",
+      "path": "output/independent_validation/detector_failure_comparison_round_002/analysis_manifest.json",
+      "sha256": "3c5ca9e2f5ca93a2f69796ed6f244f13e756bb6ed6045ab37f2a37c4fa5a385e",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "clusters",
+      "path": "output/independent_validation/diagnostic_clusters_round_001/cluster_summary.csv",
+      "sha256": "df531df2e3a5ca38ed423f9c87438f05c17f9ea8ddadece94a73f2d7c8e1caff",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "cluster_impact",
+      "path": "output/independent_validation/diagnostic_clusters_round_001/cluster_prediction_impact.csv",
+      "sha256": "d454d1311286cb9128a2fc1cad0034f2249ce2e63936adb21b086e89d25ce8eb",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "cluster_manifest",
+      "path": "output/independent_validation/diagnostic_clusters_round_001/cluster_manifest.json",
+      "sha256": "c4c91c9cd9f9e02164259486ee8bdb0351ca25da444abdf55743d057b4f277d1",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "anchors",
+      "path": "output/independent_validation/diagnostic_anchors_round_001/anchor_summary.csv",
+      "sha256": "ff04ebbe99baa82c6d6b99e632a6d3202fec2851fd221517a5e52bda93d73fee",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "anchor_recoveries",
+      "path": "output/independent_validation/diagnostic_anchors_round_001/combined_recovery_summary.csv",
+      "sha256": "67b99ab663bed1b0e613e4317dd9008e3bd2226a5f652e7a5d028707ebc973d1",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "footage_manifest",
+      "path": "output/independent_validation/footage_manifest.json",
+      "sha256": "a0f96d4aed4325dd524d7fe36b7c7f15508f9c9a99bc8017c506a953ac77201c",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "dev_comparison",
+      "path": "output/detection_experiments/reconstruction_round_001/comparison.csv",
+      "sha256": "94086baa78b4259f5117a6a1fdc9a1a5bb667a39b5ddcb67897d571b0f0c1d10",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "dev_reconstruction_only",
+      "path": "output/detection_experiments/reconstruction_round_001/reconstruction_only.csv",
+      "sha256": "5fee26da01290963b90f103b6a62cad8733c5935d60f2f32997ced3a19750538",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "dev_manifest",
+      "path": "output/detection_experiments/reconstruction_round_001/manifest.json",
+      "sha256": "df4fa28e3e54ec136ba0d058e64db6ee0a568ae152608b1b0d4210ec7c59557c",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "dev_baseline",
+      "path": "output/detection_experiments/baseline_comparison.csv",
+      "sha256": "728d824a286c76c0ba44f54c28461480ab6e2e4dd8c94096ac96c0a93ff8a021",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "dev_quality",
+      "path": "output/original/data_quality.json",
+      "sha256": "29217a06db8486ddf2ab4b3b5bf82cbf5ce12c4474ec3f6962131a00c60d32d9",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "config_tracking_v1",
+      "path": "configs/tracking_v1_frozen.json",
+      "sha256": "e170666084d1d6823427b2a4918edd8a032e707cca08e73a1fe7c248371e3fa2",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "config_wasb_overlapping",
+      "path": "configs/wasb_overlapping_experimental_v1.json",
+      "sha256": "6a496dc8bf3a1254f7b804ba84389ba0fdeb209e224ed0a3d1ff44147acbf486",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "config_wasb_reconstruction",
+      "path": "configs/wasb_reconstruction_experimental_v1.json",
+      "sha256": "a5961bfc7f35f440a6eea45f27b6207747e5f4be4f315f3a5b432cbff09db230",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "wasb_source_manifest",
+      "path": "experiments/temporal_ball_v1/source_manifest.json",
+      "sha256": "c0d72717ccf793c4b6feda4d635bfb2c4a35dc7ef95219650e12c0305df8dfe7",
+      "verification": "verified",
+      "recorded_by": 1
+    },
+    {
+      "id": "doc_tracking_v1_decision",
+      "path": "docs/tracking_v1_validation_decision.md",
+      "sha256": "e8c45b607b355b9f7106c2142ced1d707b2994106243691eeeb928d9c469fe6c",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "doc_failure_investigation",
+      "path": "docs/tracking_v1_failure_investigation.md",
+      "sha256": "1a4737594d52933a203c6214894f55a7d26c2165cb57a5659a1163613b6e4838",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "doc_phase_13_6",
+      "path": "docs/phase_13_6_detector_decision.md",
+      "sha256": "555f517bebf204f391cc5246ada4fb61e47a87a414b89f914aa7238ae83de583",
+      "verification": "unrecorded",
+      "recorded_by": 0
+    },
+    {
+      "id": "doc_phase_13_7",
+      "path": "docs/phase_13_7_detector_decision.md",
+      "sha256": "ee0e746d60b04e3ea74a25bb28904c9eb3d7592aa2f983367a99f77658e9ea36",
+      "verification": "verified",
+      "recorded_by": 1
+    }
+  ],
+  "datasets": [
+    {
+      "id": "development_001",
+      "label": "Development rally",
+      "role": "Development and tuning",
+      "frames": 214,
+      "visible": 213,
+      "uncertain": 1,
+      "not_visible": 0,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "video_sha256": "5f2584a2010864d5d8624c325d7f0571d48bd0756164657ef603dc8a97bab22d",
+      "same_as_dashboard_dataset": "original"
+    },
+    {
+      "id": "independent_001",
+      "label": "Diagnostic rally 1",
+      "role": "Diagnostic (formerly independent validation)",
+      "frames": 300,
+      "visible": 293,
+      "uncertain": 7,
+      "not_visible": 0,
+      "width": 1728,
+      "height": 1080,
+      "fps": 29.166666666666668,
+      "clip_frames": 816,
+      "start_frame": 15,
+      "end_frame": 314
+    },
+    {
+      "id": "independent_002",
+      "label": "Diagnostic rally 2",
+      "role": "Diagnostic (formerly independent validation)",
+      "frames": 108,
+      "visible": 97,
+      "uncertain": 7,
+      "not_visible": 4,
+      "width": 1728,
+      "height": 1080,
+      "fps": 28.767123287671232,
+      "clip_frames": 288,
+      "start_frame": 180,
+      "end_frame": 287
+    }
+  ],
+  "pool": {
+    "scope": "combined",
+    "label": "Diagnostic pool",
+    "frames": 408,
+    "visible": 390,
+    "uncertain": 14,
+    "not_visible": 4
+  },
+  "in_sample": true,
+  "metric_definitions": {
+    "evaluator": "Precision visible-only; confirmed precision includes not_visible predictions as false; uncertain excluded from accuracy; recall denominator all visible frames; pooled frame-level RMSE.",
+    "tolerance_px": 10,
+    "precision": "Correct predictions \u00f7 predictions on visible frames.",
+    "confirmed_precision": "Correct predictions \u00f7 predictions on visible and not-visible frames; predictions on frames annotated as not visible count as false.",
+    "recall": "Correct predictions \u00f7 all visible frames.",
+    "coverage": "Frames with any prediction \u00f7 all frames, including wrong predictions.",
+    "rmse": "Root-mean-square pixel error pooled over every visible prediction, gross errors included.",
+    "oracle_recall": "Best recall any candidate selection could reach, judged retrospectively against ground truth; an upper bound, not a result.",
+    "f1": "Harmonic mean of confirmed precision and recall, as in the Phase 13.8 metrics.",
+    "uncertain": "Frames annotated as uncertain are excluded from every accuracy metric.",
+    "correct": "A prediction within 10 px (Euclidean, image pixels) of the annotated ball position."
+  },
+  "acceptance_policy": {
+    "tolerance_px": 10.0,
+    "minimum_confirmed_precision_pct": 95.0,
+    "minimum_recall_pct": 75.0,
+    "maximum_rmse_px": 10.0,
+    "require_no_new_confirmed_false_positions": true,
+    "require_no_lost_correct_raw_positions": true,
+    "apply_acceptance_checks_per_rally_and_pooled": true,
+    "fallback_if_no_improvement": "unmodified_raw_detector"
+  },
+  "acceptance_interpretation": "Strict eligibility requires safety and measurable improvement per scope, including per rally and pooled; pooled-only improvement eligibility reported separately as diagnostic; reconstruction precision N/A when zero reconstructed; oracle separately detector-only",
+  "detectors": [
+    {
+      "id": "yolov5_reference",
+      "name": "Reference-implementation YOLOv5 tennis-ball detector",
+      "version": "yolo5_last.pt",
+      "weights_sha256": "78ee855b3cf621c28c481f3cf2ed9ef3fad96437cf6f58aeac70ed25b8be94db",
+      "settings": "confidence 0.15 at 640 px for the original ETL input",
+      "status": "Input to the production baseline"
+    },
+    {
+      "id": "original_etl",
+      "name": "Original ETL",
+      "version": "src/transform.py",
+      "source_sha256": "63dbe70fbaa2ae7f09dc857c6ba303362ec1ebc3b24c5991df73e9815bd975e6",
+      "settings": "outlier removal (isolated jumps > 150 px) and linear interpolation of gaps of at most 3 frames",
+      "status": "Production baseline"
+    },
+    {
+      "id": "tracking_v1",
+      "name": "Tracking V1",
+      "version": "courtvision_tracking_v1",
+      "config_sha256": "e170666084d1d6823427b2a4918edd8a032e707cca08e73a1fe7c248371e3fa2",
+      "settings": "YOLOv5 primary 640 px @ 0.025, fallback 768 px @ 0.15, temporal recovery from 640 px @ 0.01, 960 px @ 0.15; gap_aware_v2 preprocessing; hybrid_v2 reconstruction (max gap 10); offline and bidirectional",
+      "status": "Rejected for production; frozen"
+    },
+    {
+      "id": "wasb",
+      "name": "WASB tennis HRNet",
+      "upstream": "https://github.com/nttcom/WASB-SBDT",
+      "upstream_commit": "923462cacdeb3353b84ddebdedb3f4b7a8553b0f",
+      "checkpoint_sha256": "9d391239ab10c733f8e5bfadf16ab72838e7a8ebc88e8ae2038501c03d42b4bb",
+      "source_license": "MIT",
+      "checkpoint_usage": "local academic evaluation only",
+      "redistribution_rights": "unverified",
+      "thresholds_evaluated": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "settings": "overlapping windows of 3 frames, stride 1, pixelwise_maximum, threshold > 0.5, maximum heatmap mass; non-overlapping 3-frame windows for the original decoder",
+      "status": "Experimental; not promoted"
+    },
+    {
+      "id": "tracknetv2",
+      "name": "TrackNetV2 tennis checkpoint (WASB-SBDT model zoo)",
+      "upstream_commit": "923462cacdeb3353b84ddebdedb3f4b7a8553b0f",
+      "checkpoint_sha256": "f9995157411550c9f5a829e6fa58d2d7c276912fa9b02e5509c199f91b37a51d",
+      "redistribution_rights": "unverified",
+      "source_licensing": "historical source licensing unresolved",
+      "thresholds_evaluated": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "status": "Evaluated; fusion deferred"
+    },
+    {
+      "id": "guarded_reconstruction",
+      "name": "wasb_reconstruction_experimental_v1",
+      "config_sha256": "a5961bfc7f35f440a6eea45f27b6207747e5f4be4f315f3a5b432cbff09db230",
+      "settings": "remove_ball_outliers_v2 preprocessing; guarded_hybrid_v2 reconstruction (max gap 3); offline",
+      "status": "Evaluated in Phase 13.8F; not strictly eligible"
+    }
+  ],
+  "methods": [
+    {
+      "method_id": "original_ai",
+      "label": "Original AI (raw YOLOv5)",
+      "family": "Original pipeline",
+      "variant": "raw detections",
+      "threshold": null,
+      "status": "Input to production (raw detector)",
+      "headline": true,
+      "sweep": null
+    },
+    {
+      "method_id": "original_etl",
+      "label": "Original ETL",
+      "family": "Original pipeline",
+      "variant": "outlier removal + linear interpolation",
+      "threshold": null,
+      "status": "Approved baseline",
+      "headline": true,
+      "sweep": null
+    },
+    {
+      "method_id": "tracking_v1",
+      "label": "Tracking V1",
+      "family": "Tracking V1",
+      "variant": "fusion + temporal recovery + hybrid_v2",
+      "threshold": null,
+      "status": "Rejected",
+      "headline": true,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_original_0.30",
+      "label": "WASB original 0.30",
+      "family": "WASB",
+      "variant": "non-overlapping windows",
+      "threshold": 0.3,
+      "status": "Reference control",
+      "headline": true,
+      "sweep": "WASB original (non-overlapping)"
+    },
+    {
+      "method_id": "wasb_maximum_0.50",
+      "label": "WASB maximum 0.50",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 maximum fusion",
+      "threshold": 0.5,
+      "status": "Selected experimental detector",
+      "headline": true,
+      "sweep": "WASB maximum (overlapping)"
+    },
+    {
+      "method_id": "wasb_maximum_0.30",
+      "label": "WASB maximum 0.30",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 maximum fusion",
+      "threshold": 0.3,
+      "status": "Higher-recall challenger",
+      "headline": true,
+      "sweep": "WASB maximum (overlapping)"
+    },
+    {
+      "method_id": "tracknetv2_0.50",
+      "label": "TrackNetV2 0.50",
+      "family": "TrackNetV2",
+      "variant": "3-frame windows",
+      "threshold": 0.5,
+      "status": "Evaluated \u00b7 fusion deferred",
+      "headline": true,
+      "sweep": "TrackNetV2"
+    },
+    {
+      "method_id": "wasb_original_0.30_recovery_v1",
+      "label": "WASB 0.30 + Cached Recovery V1",
+      "family": "WASB",
+      "variant": "cached-candidate recovery",
+      "threshold": 0.3,
+      "status": "Rejected",
+      "headline": true,
+      "sweep": null
+    },
+    {
+      "method_id": "tracking_v1_fused",
+      "label": "Tracking V1 \u00b7 fused detections",
+      "family": "Tracking V1",
+      "variant": "stage",
+      "threshold": null,
+      "status": "Tracking V1 stage",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "tracking_v1_gap_aware",
+      "label": "Tracking V1 \u00b7 gap-aware preprocessing",
+      "family": "Tracking V1",
+      "variant": "stage",
+      "threshold": null,
+      "status": "Tracking V1 stage",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "tracking_v1_primary",
+      "label": "Tracking V1 \u00b7 primary detections",
+      "family": "Tracking V1",
+      "variant": "stage",
+      "threshold": null,
+      "status": "Tracking V1 stage",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "tracknetv2_0.05",
+      "label": "TrackNetV2 0.05",
+      "family": "TrackNetV2",
+      "variant": "3-frame windows",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "TrackNetV2"
+    },
+    {
+      "method_id": "tracknetv2_0.10",
+      "label": "TrackNetV2 0.10",
+      "family": "TrackNetV2",
+      "variant": "3-frame windows",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "TrackNetV2"
+    },
+    {
+      "method_id": "tracknetv2_0.20",
+      "label": "TrackNetV2 0.20",
+      "family": "TrackNetV2",
+      "variant": "3-frame windows",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "TrackNetV2"
+    },
+    {
+      "method_id": "tracknetv2_0.30",
+      "label": "TrackNetV2 0.30",
+      "family": "TrackNetV2",
+      "variant": "3-frame windows",
+      "threshold": 0.3,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "TrackNetV2"
+    },
+    {
+      "method_id": "wasb_consensus_0.05",
+      "label": "WASB consensus 0.05",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 consensus fusion",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_consensus_0.10",
+      "label": "WASB consensus 0.10",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 consensus fusion",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_consensus_0.20",
+      "label": "WASB consensus 0.20",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 consensus fusion",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_consensus_0.30",
+      "label": "WASB consensus 0.30",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 consensus fusion",
+      "threshold": 0.3,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_consensus_0.50",
+      "label": "WASB consensus 0.50",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 consensus fusion",
+      "threshold": 0.5,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_maximum_0.05",
+      "label": "WASB maximum 0.05",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 maximum fusion",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB maximum (overlapping)"
+    },
+    {
+      "method_id": "wasb_maximum_0.10",
+      "label": "WASB maximum 0.10",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 maximum fusion",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB maximum (overlapping)"
+    },
+    {
+      "method_id": "wasb_maximum_0.20",
+      "label": "WASB maximum 0.20",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 maximum fusion",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB maximum (overlapping)"
+    },
+    {
+      "method_id": "wasb_mean_0.05",
+      "label": "WASB mean 0.05",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 mean fusion",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_mean_0.10",
+      "label": "WASB mean 0.10",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 mean fusion",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_mean_0.20",
+      "label": "WASB mean 0.20",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 mean fusion",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_mean_0.30",
+      "label": "WASB mean 0.30",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 mean fusion",
+      "threshold": 0.3,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_mean_0.50",
+      "label": "WASB mean 0.50",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 mean fusion",
+      "threshold": 0.5,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_middle_0.05",
+      "label": "WASB middle 0.05",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 middle fusion",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_middle_0.10",
+      "label": "WASB middle 0.10",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 middle fusion",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_middle_0.20",
+      "label": "WASB middle 0.20",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 middle fusion",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_middle_0.30",
+      "label": "WASB middle 0.30",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 middle fusion",
+      "threshold": 0.3,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_middle_0.50",
+      "label": "WASB middle 0.50",
+      "family": "WASB",
+      "variant": "overlapping windows \u00b7 middle fusion",
+      "threshold": 0.5,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": null
+    },
+    {
+      "method_id": "wasb_original_0.05",
+      "label": "WASB original 0.05",
+      "family": "WASB",
+      "variant": "non-overlapping windows",
+      "threshold": 0.05,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB original (non-overlapping)"
+    },
+    {
+      "method_id": "wasb_original_0.10",
+      "label": "WASB original 0.10",
+      "family": "WASB",
+      "variant": "non-overlapping windows",
+      "threshold": 0.1,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB original (non-overlapping)"
+    },
+    {
+      "method_id": "wasb_original_0.20",
+      "label": "WASB original 0.20",
+      "family": "WASB",
+      "variant": "non-overlapping windows",
+      "threshold": 0.2,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB original (non-overlapping)"
+    },
+    {
+      "method_id": "wasb_original_0.50",
+      "label": "WASB original 0.50",
+      "family": "WASB",
+      "variant": "non-overlapping windows",
+      "threshold": 0.5,
+      "status": "Evaluated, not selected",
+      "headline": false,
+      "sweep": "WASB original (non-overlapping)"
+    }
+  ],
+  "decisions": [
+    {
+      "subject": "Original ETL",
+      "decision": "Approved production baseline",
+      "basis": "formal",
+      "source": "docs/tracking_v1_validation_decision.md",
+      "quote": "The original ETL remains the production baseline.",
+      "evidence": "Pool: confirmed precision 93.41%, recall 21.79%"
+    },
+    {
+      "subject": "Tracking V1",
+      "decision": "Rejected for production promotion; frozen as experimental",
+      "basis": "formal",
+      "source": "docs/tracking_v1_validation_decision.md",
+      "quote": "REJECTED FOR PRODUCTION PROMOTION.",
+      "evidence": "Development rally precision 100.0% vs pool confirmed precision 49.69% with 162 false predictions"
+    },
+    {
+      "subject": "WASB maximum 0.50",
+      "decision": "Selected experimental detector",
+      "basis": "formal",
+      "source": "docs/phase_13_7_detector_decision.md",
+      "quote": "Selected experimental detector",
+      "evidence": "Pool: confirmed precision 96.71%, recall 82.82%, RMSE 4.49 px"
+    },
+    {
+      "subject": "WASB maximum 0.30",
+      "decision": "Higher-recall experimental challenger",
+      "basis": "formal",
+      "source": "docs/phase_13_7_detector_decision.md",
+      "quote": "Retain Maximum 0.30 as a higher-recall experimental challenger.",
+      "evidence": "Pool: recall 85.13%, maximum error 91.0 px"
+    },
+    {
+      "subject": "TrackNetV2 fusion",
+      "decision": "Deferred",
+      "basis": "formal",
+      "source": "docs/phase_13_6_detector_decision.md",
+      "quote": "Defer TrackNetV2 fusion and additional YOLO inference.",
+      "evidence": "Pool: TrackNetV2 0.50 recall 68.46%; correct on 4 frames WASB 0.30 got wrong, 0 of its missing detections"
+    },
+    {
+      "subject": "Cached Recovery V1",
+      "decision": "Rejected (listed under rejected or deferred approaches)",
+      "basis": "formal",
+      "source": "docs/phase_13_7_detector_decision.md",
+      "quote": "Cached Recovery V1",
+      "evidence": "2 of 4 scored recoveries correct (50%)"
+    },
+    {
+      "subject": "Phase 13.8 guarded reconstruction",
+      "decision": "Not strictly eligible for any detector",
+      "basis": "inferred",
+      "source": "output/independent_validation/wasb_reconstruction_evaluation_round_001/detector_decisions.csv",
+      "quote": null,
+      "evidence": "preprocessing_eligible_strict is False for all 3 detectors; all_scope_safety_pass is True for all; reconstruction added 0 positions"
+    }
+  ],
+  "findings": {
+    "complementarity": {
+      "wasb_threshold": 0.3,
+      "tracknetv2_threshold": 0.5,
+      "combined": {
+        "both_correct": 263,
+        "wasb_only": 49,
+        "tracknetv2_only": 4,
+        "neither": 74,
+        "tracknetv2_fixes_wasb_missing": 0,
+        "tracknetv2_fixes_wasb_incorrect": 4
+      },
+      "independent_001": {
+        "both_correct": 196,
+        "wasb_only": 29,
+        "tracknetv2_only": 4,
+        "neither": 64,
+        "tracknetv2_fixes_wasb_missing": 0,
+        "tracknetv2_fixes_wasb_incorrect": 4
+      },
+      "independent_002": {
+        "both_correct": 67,
+        "wasb_only": 20,
+        "tracknetv2_only": 0,
+        "neither": 10,
+        "tracknetv2_fixes_wasb_missing": 0,
+        "tracknetv2_fixes_wasb_incorrect": 0
+      }
+    },
+    "wasb_failures": {
+      "rally": "combined",
+      "visible": 390,
+      "wasb_0_30_correct": 312,
+      "primary_failures": 78,
+      "primary_missing": 69,
+      "primary_wrong": 9,
+      "recoverable_selected_other_threshold": 22,
+      "recoverable_candidate_only": 11,
+      "no_correct_candidate_any_threshold": 45,
+      "any_original_baseline_recovers": 10,
+      "tracknet_0_50_recovers": 4,
+      "any_threshold_selected_oracle_recall_pct": 85.64102564102564,
+      "any_threshold_candidate_oracle_recall_pct": 88.46153846153847
+    },
+    "clusters": {
+      "definition": {
+        "radius_px": 8.0,
+        "minimum_distinct_frames": 5,
+        "incorrect_threshold_px": 10.0,
+        "algorithm": "greedy_fixed_radius"
+      },
+      "total": 11,
+      "by_rally": {
+        "independent_001": 6,
+        "independent_002": 5
+      },
+      "tracking_v1_false_near_clusters": 159,
+      "tracking_v1_false_near_clusters_by_rally": {
+        "independent_001": 155,
+        "independent_002": 4
+      },
+      "tracking_v1_false_total": {
+        "independent_001": 158,
+        "independent_002": 4,
+        "combined": 162
+      },
+      "dominant_cluster_false_frames": {
+        "independent_001": 293,
+        "independent_002": 76
+      }
+    },
+    "anchors": {
+      "total": 308,
+      "correct": 145,
+      "incorrect": 155,
+      "unscored": 8,
+      "by_source": {
+        "fallback": {
+          "correct": 20,
+          "incorrect": 0,
+          "unscored": 0
+        },
+        "primary": {
+          "correct": 125,
+          "incorrect": 155,
+          "unscored": 8
+        }
+      }
+    },
+    "temporal_recoveries": {
+      "total": 26,
+      "correct": 17,
+      "incorrect": 9,
+      "by_anchor_pair": {
+        "both_correct": {
+          "accepted_correct": 17,
+          "accepted_incorrect": 0
+        },
+        "two_incorrect": {
+          "accepted_correct": 0,
+          "accepted_incorrect": 9
+        }
+      }
+    },
+    "cached_recovery": {
+      "recovered_correct": 2,
+      "recovered_confirmed_false": 2,
+      "recovered_uncertain": 1,
+      "recovered_confirmed_precision_pct": 50.0,
+      "decisions": {
+        "ambiguous_candidates": 2,
+        "gap_too_long": 54,
+        "no_candidate_within_gate": 11,
+        "recovered": 5,
+        "unbracketed_gap": 6,
+        "weak_anchor": 5
+      }
+    }
+  },
+  "verified_claims": [
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Development frames",
+      "documented": 214,
+      "observed": 214.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Development visible frames",
+      "documented": 213,
+      "observed": 213.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development coverage %",
+      "documented": 85.514,
+      "observed": 85.514019,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development RMSE px",
+      "documented": 3.549,
+      "observed": 3.549027,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development max error px",
+      "documented": 8.793,
+      "observed": 8.792663,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development precision @5 px %",
+      "documented": 89.071,
+      "observed": 89.071038,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development precision @10 px %",
+      "documented": 100.0,
+      "observed": 100.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 development incorrect @10 px",
+      "documented": 0,
+      "observed": 0.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Pool frames",
+      "documented": 408,
+      "observed": 408.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Pool visible frames",
+      "documented": 390,
+      "observed": 390.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Pool uncertain frames",
+      "documented": 14,
+      "observed": 14.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Pool not-visible frames",
+      "documented": 4,
+      "observed": 4.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool coverage %",
+      "documented": 81.127,
+      "observed": 81.127451,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool RMSE px",
+      "documented": 354.275,
+      "observed": 354.274867,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool max error px",
+      "documented": 829.504,
+      "observed": 829.503825,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool precision @5 px %",
+      "documented": 38.509,
+      "observed": 38.509317,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool precision @10 px %",
+      "documented": 49.689,
+      "observed": 49.689441,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool recall @10 px %",
+      "documented": 41.026,
+      "observed": 41.025641,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 pool incorrect predictions",
+      "documented": 162,
+      "observed": 162.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 1 RMSE px",
+      "documented": 379.876,
+      "observed": 379.876346,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 1 precision @10 px %",
+      "documented": 39.924,
+      "observed": 39.923954,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 1 incorrect predictions",
+      "documented": 158,
+      "observed": 158.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 2 RMSE px",
+      "documented": 204.274,
+      "observed": 204.274292,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 2 precision @10 px %",
+      "documented": 93.22,
+      "observed": 93.220339,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_validation_decision.md",
+      "claim": "Tracking V1 rally 2 incorrect predictions",
+      "documented": 4,
+      "observed": 4.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 correct detections",
+      "documented": 312,
+      "observed": 312.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 missing visible detections",
+      "documented": 69,
+      "observed": 69.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 incorrect visible detections",
+      "documented": 9,
+      "observed": 9.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 confirmed precision %",
+      "documented": 96.894,
+      "observed": 96.89441,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 recall %",
+      "documented": 80.0,
+      "observed": 80.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "WASB 0.30 RMSE px",
+      "documented": 4.716,
+      "observed": 4.716338,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Complementarity: both correct",
+      "documented": 263,
+      "observed": 263.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Complementarity: WASB only",
+      "documented": 49,
+      "observed": 49.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Complementarity: TrackNetV2 only",
+      "documented": 4,
+      "observed": 4.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Complementarity: neither",
+      "documented": 74,
+      "observed": 74.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Missing WASB observations recovered by TrackNetV2",
+      "documented": 0,
+      "observed": 0.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Failures correct at another threshold",
+      "documented": 22,
+      "observed": 22.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Failures with a correct candidate only",
+      "documented": 11,
+      "observed": 11.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Failures with no correct candidate",
+      "documented": 45,
+      "observed": 45.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Cross-threshold selected oracle recall %",
+      "documented": 85.641,
+      "observed": 85.641026,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_6_detector_decision.md",
+      "claim": "Cross-threshold candidate oracle recall %",
+      "documented": 88.462,
+      "observed": 88.461538,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 correct observations",
+      "documented": 323,
+      "observed": 323.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 confirmed false observations",
+      "documented": 11,
+      "observed": 11.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 confirmed precision %",
+      "documented": 96.707,
+      "observed": 96.706587,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 recall %",
+      "documented": 82.821,
+      "observed": 82.820513,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 F1 %",
+      "documented": 89.227,
+      "observed": 89.226519,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 RMSE px",
+      "documented": 4.493,
+      "observed": 4.492759,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 max error px",
+      "documented": 14.408,
+      "observed": 14.407812,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.50 candidate oracle recall %",
+      "documented": 82.821,
+      "observed": 82.820513,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 correct observations",
+      "documented": 332,
+      "observed": 332.0,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 confirmed precision %",
+      "documented": 96.793,
+      "observed": 96.793003,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 recall %",
+      "documented": 85.128,
+      "observed": 85.128205,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 RMSE px",
+      "documented": 6.846,
+      "observed": 6.845512,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 max error px",
+      "documented": 90.988,
+      "observed": 90.987799,
+      "passed": true
+    },
+    {
+      "source": "docs/phase_13_7_detector_decision.md",
+      "claim": "Maximum 0.30 candidate oracle recall %",
+      "documented": 85.385,
+      "observed": 85.384615,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Persistent false-candidate clusters",
+      "documented": 11,
+      "observed": 11.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Incorrect final predictions near clusters",
+      "documented": 159,
+      "observed": 159.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Share of incorrect predictions near clusters %",
+      "documented": 98.148,
+      "observed": 98.148148,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Rally 1 dominant cluster false frames",
+      "documented": 293,
+      "observed": 293.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Rally 2 dominant cluster false frames",
+      "documented": 76,
+      "observed": 76.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Rally 1 incorrect predictions near dominant cluster",
+      "documented": 155,
+      "observed": 155.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Total motion anchors",
+      "documented": 308,
+      "observed": 308.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Correct anchors",
+      "documented": 145,
+      "observed": 145.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Incorrect anchors",
+      "documented": 155,
+      "observed": 155.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Unscored anchors",
+      "documented": 8,
+      "observed": 8.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Selected visible recoveries",
+      "documented": 26,
+      "observed": 26.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Correct recoveries",
+      "documented": 17,
+      "observed": 17.0,
+      "passed": true
+    },
+    {
+      "source": "docs/tracking_v1_failure_investigation.md",
+      "claim": "Incorrect recoveries",
+      "documented": 9,
+      "observed": 9.0,
+      "passed": true
+    }
+  ],
+  "cross_checks": [
+    {
+      "check": "WASB original 0.30 (independent_001) matches the context evaluation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WASB original 0.30 (independent_001) matches the cached-recovery control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WASB original 0.30 (combined) matches the context evaluation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WASB original 0.30 (combined) matches the cached-recovery control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WASB original 0.30 (independent_002) matches the context evaluation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "WASB original 0.30 (independent_002) matches the cached-recovery control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "wasb_maximum_0.50 matches the Phase 13.8 raw stage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "wasb_maximum_0.30 matches the Phase 13.8 raw stage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "wasb_original_0.30 matches the Phase 13.8 raw stage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tracking V1 development row matches the frozen configuration's benchmark",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Original AI development row is reproduced by the 640 px / 0.15 baseline run",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tracking V1 development reconstruction matches reconstruction_only.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tracking V1 pool reconstruction matches evaluation_v1 reconstruction_only.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cached Recovery V1 counts match its evaluation manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Guarded reconstruction placed 0 positions in every scope for every detector",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "maximum_050 preprocessing rejections match acceptance checks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "maximum_030 preprocessing rejections match acceptance checks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_030 preprocessing rejections match acceptance checks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Complementarity per-rally counts add up to the pooled counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 176 metric rows recompute from their own counts",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "excluded": [
+    "annotation files and any ground-truth coordinates",
+    "frame-level error tables and candidate tables",
+    "cached heatmaps, predictions and detections",
+    "video footage and footage file paths",
+    "model weights and third-party source code"
+  ],
+  "schema_version": 1,
+  "tables": {
+    "pool_methods.csv": {
+      "sha256": "1e316aab555a418a12311d72d950313aa59e1b5d9bb5d60dab9e3f762b0ba024",
+      "rows": 111
+    },
+    "development_methods.csv": {
+      "sha256": "aa39f3a58ea17d04fb1583db5d997d9d13696585a9c2503b46fd26c24e6adf80",
+      "rows": 5
+    },
+    "reconstruction.csv": {
+      "sha256": "3c32969cacb135eb5a141b87565fbf4bfd4187b38481d864dc5c890910103f02",
+      "rows": 8
+    },
+    "phase13_8_metrics.csv": {
+      "sha256": "340164186a1cdc98d3341df3a341ef44bcfbda0541568d496886b51a4c954f4a",
+      "rows": 60
+    },
+    "phase13_8_acceptance.csv": {
+      "sha256": "d8c39adb64a584da27047cb56b149402aad0deadc1d13d6b4b04ea47cef70e3a",
+      "rows": 15
+    },
+    "phase13_8_decisions.csv": {
+      "sha256": "8ceb0ba6dc60ee7faee9288c36d633a01606ef98be377296ee4b148a2dc237d3",
+      "rows": 3
+    }
+  },
+  "publication_scope": "aggregate_results_only"
+}

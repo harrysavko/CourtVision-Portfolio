@@ -1,0 +1,70 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+**/secrets.toml
+*.pem
+*.key
+*.pfx
+*.p12
+*.htpasswd
+*credentials*
+*PRIVATE*
+*private*
+
+# Restricted data and deployment artifacts
+private_data/
+local_data/
+research_data/
+approved_assets/
+replay_assets/
+reference_ai/
+data/
+expected_output/
+output/
+docker_output/
+backups/
+cache/
+
+# Media pending individual approval
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Model weights and intermediate arrays
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.pkl
+*.pickle
+weights/
+checkpoints/
+
+# Archives and logs
+*.zip
+*.tar
+*.tar.gz
+*.log
+
+# Local development tooling
+.agents/
+.claude/
+.vscode/
+.idea/
+node_modules/

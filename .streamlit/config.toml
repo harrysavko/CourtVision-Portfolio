@@ -1,0 +1,18 @@
+# Streamlit configuration for the CourtVision dashboard (dashboard/app.py).
+# Streamlit reads this file from the working directory, so run the app from the
+# repository root: `streamlit run dashboard/app.py`. Streamlit Community Cloud
+# also reads it from the repository root.
+
+[theme]
+base = "dark"
+primaryColor = "#C5F04A"
+backgroundColor = "#0A1224"
+secondaryBackgroundColor = "#111C33"
+textColor = "#E6ECF5"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

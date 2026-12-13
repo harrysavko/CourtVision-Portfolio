@@ -1,0 +1,11 @@
+{
+  "match_id": "synthetic_match_001",
+  "fps": 30.0,
+  "shot_frames": [
+    10,
+    55,
+    100,
+    145,
+    190
+  ]
+}
